@@ -1,0 +1,91 @@
+cohorte,hilo,id_mensaje,autor,mensaje,tipo_foro,posicion_hilo
+C01,H00,M00-00,101,No encuentro el cuestionario del módulo.,consultas,Inicio de hilo
+C01,H00,M00-01,102,No puedo acceder al foro.,consultas,Respuesta
+C01,H00,M00-02,103,¿Hasta cuándo puedo enviar el trabajo?,consultas,Respuesta
+C01,H01,M00-03,104,No entiendo la consigna del trabajo.,consultas,Inicio de hilo
+C01,H01,M00-04,105,Me pasa lo mismo.,consultas,Respuesta
+C01,H01,M00-05,106,Gracias por la aclaración.,consultas,Respuesta
+C01,H02,M00-06,107,Les damos la bienvenida al foro.,consultas,Inicio de hilo
+C01,H02,M00-07,108,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C01,H02,M00-08,109,No puedo acceder al foro.,consultas,Respuesta
+C01,H03,M00-09,110,¿Hasta cuándo puedo enviar el trabajo?,consultas,Inicio de hilo
+C01,H03,M00-10,111,No entiendo la consigna del trabajo.,consultas,Respuesta
+C01,H03,M00-11,112,Me pasa lo mismo.,consultas,Respuesta
+C01,H04,M00-12,113,Gracias por la aclaración.,consultas,Inicio de hilo
+C01,H04,M00-13,114,Les damos la bienvenida al foro.,consultas,Respuesta
+C01,H04,M00-14,115,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C02,H00,M01-00,1101,No encuentro el cuestionario del módulo.,consultas,Inicio de hilo
+C02,H00,M01-01,1102,No puedo acceder al foro.,consultas,Respuesta
+C02,H00,M01-02,1103,¿Hasta cuándo puedo enviar el trabajo?,consultas,Respuesta
+C02,H01,M01-03,1104,No entiendo la consigna del trabajo.,consultas,Inicio de hilo
+C02,H01,M01-04,1105,Me pasa lo mismo.,consultas,Respuesta
+C02,H01,M01-05,1106,Gracias por la aclaración.,consultas,Respuesta
+C02,H02,M01-06,1107,Les damos la bienvenida al foro.,consultas,Inicio de hilo
+C02,H02,M01-07,1108,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C02,H02,M01-08,1109,No puedo acceder al foro.,consultas,Respuesta
+C02,H03,M01-09,1110,¿Hasta cuándo puedo enviar el trabajo?,consultas,Inicio de hilo
+C02,H03,M01-10,1111,No entiendo la consigna del trabajo.,consultas,Respuesta
+C02,H03,M01-11,1112,Me pasa lo mismo.,consultas,Respuesta
+C02,H04,M01-12,1113,Gracias por la aclaración.,consultas,Inicio de hilo
+C02,H04,M01-13,1114,Les damos la bienvenida al foro.,consultas,Respuesta
+C02,H04,M01-14,1115,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C03,H00,M02-00,2101,No encuentro el cuestionario del módulo.,consultas,Inicio de hilo
+C03,H00,M02-01,2102,No puedo acceder al foro.,consultas,Respuesta
+C03,H00,M02-02,2103,¿Hasta cuándo puedo enviar el trabajo?,consultas,Respuesta
+C03,H01,M02-03,2104,No entiendo la consigna del trabajo.,consultas,Inicio de hilo
+C03,H01,M02-04,2105,Me pasa lo mismo.,consultas,Respuesta
+C03,H01,M02-05,2106,Gracias por la aclaración.,consultas,Respuesta
+C03,H02,M02-06,2107,Les damos la bienvenida al foro.,consultas,Inicio de hilo
+C03,H02,M02-07,2108,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C03,H02,M02-08,2109,No puedo acceder al foro.,consultas,Respuesta
+C03,H03,M02-09,2110,¿Hasta cuándo puedo enviar el trabajo?,consultas,Inicio de hilo
+C03,H03,M02-10,2111,No entiendo la consigna del trabajo.,consultas,Respuesta
+C03,H03,M02-11,2112,Me pasa lo mismo.,consultas,Respuesta
+C03,H04,M02-12,2113,Gracias por la aclaración.,consultas,Inicio de hilo
+C03,H04,M02-13,2114,Les damos la bienvenida al foro.,consultas,Respuesta
+C03,H04,M02-14,2115,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C04,H00,M03-00,3101,No encuentro el cuestionario del módulo.,consultas,Inicio de hilo
+C04,H00,M03-01,3102,No puedo acceder al foro.,consultas,Respuesta
+C04,H00,M03-02,3103,¿Hasta cuándo puedo enviar el trabajo?,consultas,Respuesta
+C04,H01,M03-03,3104,No entiendo la consigna del trabajo.,consultas,Inicio de hilo
+C04,H01,M03-04,3105,Me pasa lo mismo.,consultas,Respuesta
+C04,H01,M03-05,3106,Gracias por la aclaración.,consultas,Respuesta
+C04,H02,M03-06,3107,Les damos la bienvenida al foro.,consultas,Inicio de hilo
+C04,H02,M03-07,3108,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C04,H02,M03-08,3109,No puedo acceder al foro.,consultas,Respuesta
+C04,H03,M03-09,3110,¿Hasta cuándo puedo enviar el trabajo?,consultas,Inicio de hilo
+C04,H03,M03-10,3111,No entiendo la consigna del trabajo.,consultas,Respuesta
+C04,H03,M03-11,3112,Me pasa lo mismo.,consultas,Respuesta
+C04,H04,M03-12,3113,Gracias por la aclaración.,consultas,Inicio de hilo
+C04,H04,M03-13,3114,Les damos la bienvenida al foro.,consultas,Respuesta
+C04,H04,M03-14,3115,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C05,H00,M04-00,4101,No encuentro el cuestionario del módulo.,consultas,Inicio de hilo
+C05,H00,M04-01,4102,No puedo acceder al foro.,consultas,Respuesta
+C05,H00,M04-02,4103,¿Hasta cuándo puedo enviar el trabajo?,consultas,Respuesta
+C05,H01,M04-03,4104,No entiendo la consigna del trabajo.,consultas,Inicio de hilo
+C05,H01,M04-04,4105,Me pasa lo mismo.,consultas,Respuesta
+C05,H01,M04-05,4106,Gracias por la aclaración.,consultas,Respuesta
+C05,H02,M04-06,4107,Les damos la bienvenida al foro.,consultas,Inicio de hilo
+C05,H02,M04-07,4108,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C05,H02,M04-08,4109,No puedo acceder al foro.,consultas,Respuesta
+C05,H03,M04-09,4110,¿Hasta cuándo puedo enviar el trabajo?,consultas,Inicio de hilo
+C05,H03,M04-10,4111,No entiendo la consigna del trabajo.,consultas,Respuesta
+C05,H03,M04-11,4112,Me pasa lo mismo.,consultas,Respuesta
+C05,H04,M04-12,4113,Gracias por la aclaración.,consultas,Inicio de hilo
+C05,H04,M04-13,4114,Les damos la bienvenida al foro.,consultas,Respuesta
+C05,H04,M04-14,4115,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C06,H00,M05-00,5101,No encuentro el cuestionario del módulo.,consultas,Inicio de hilo
+C06,H00,M05-01,5102,No puedo acceder al foro.,consultas,Respuesta
+C06,H00,M05-02,5103,¿Hasta cuándo puedo enviar el trabajo?,consultas,Respuesta
+C06,H01,M05-03,5104,No entiendo la consigna del trabajo.,consultas,Inicio de hilo
+C06,H01,M05-04,5105,Me pasa lo mismo.,consultas,Respuesta
+C06,H01,M05-05,5106,Gracias por la aclaración.,consultas,Respuesta
+C06,H02,M05-06,5107,Les damos la bienvenida al foro.,consultas,Inicio de hilo
+C06,H02,M05-07,5108,No encuentro el cuestionario del módulo.,consultas,Respuesta
+C06,H02,M05-08,5109,No puedo acceder al foro.,consultas,Respuesta
+C06,H03,M05-09,5110,¿Hasta cuándo puedo enviar el trabajo?,consultas,Inicio de hilo
+C06,H03,M05-10,5111,No entiendo la consigna del trabajo.,consultas,Respuesta
+C06,H03,M05-11,5112,Me pasa lo mismo.,consultas,Respuesta
+C06,H04,M05-12,5113,Gracias por la aclaración.,consultas,Inicio de hilo
+C06,H04,M05-13,5114,Les damos la bienvenida al foro.,consultas,Respuesta
+C06,H04,M05-14,5115,No encuentro el cuestionario del módulo.,consultas,Respuesta

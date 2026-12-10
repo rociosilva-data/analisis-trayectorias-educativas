@@ -1,0 +1,19 @@
+cohorte,actividad,tipo,personas,evaluables,aprobados,intentos_excedidos
+C01,Actividad optativa,optativo,78,0,0,21
+C01,Modulo 1 obligatorio,obligatorio,78,78,59,17
+C01,Modulo 2 obligatorio,obligatorio,78,78,61,17
+C02,Actividad optativa,optativo,80,0,0,18
+C02,Modulo 1 obligatorio,obligatorio,80,80,62,31
+C02,Modulo 2 obligatorio,obligatorio,80,80,55,17
+C03,Actividad optativa,optativo,81,0,0,15
+C03,Modulo 1 obligatorio,obligatorio,81,81,56,20
+C03,Modulo 2 obligatorio,obligatorio,81,81,63,12
+C04,Actividad optativa,optativo,81,0,0,21
+C04,Modulo 1 obligatorio,obligatorio,81,81,61,19
+C04,Modulo 2 obligatorio,obligatorio,81,81,60,23
+C05,Actividad optativa,optativo,84,0,0,23
+C05,Modulo 1 obligatorio,obligatorio,84,84,65,18
+C05,Modulo 2 obligatorio,obligatorio,84,84,64,20
+C06,Actividad optativa,optativo,84,0,0,26
+C06,Modulo 1 obligatorio,obligatorio,84,84,61,22
+C06,Modulo 2 obligatorio,obligatorio,84,84,65,16
